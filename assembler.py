@@ -1,5 +1,3 @@
-# Code is provided by Nestor So
-
 """
 Mini SRC Assembler
 Converts assembly instructions to 32-bit machine code
